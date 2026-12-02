@@ -14,6 +14,7 @@ file_path = "E:\new_usecase\Brazilian_ecom_orders_datasets\olist_sellers_dataset
 # GCS File Name 
 dest_file_name = "olist_sellers_dataset.csv"
 
+# new feature to create a bucket in GCP
 default_args = {
     "owner" : "python_empty_operator",
     "depends_on_past" : False,
